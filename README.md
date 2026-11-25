@@ -68,6 +68,8 @@ Contact 2:
 •	Phone: 9876501234
 •	Email: priya@gmail.com
 
+<img width="2076" height="2152" alt="Screenshot_20261125_090456" src="https://github.com/user-attachments/assets/6c81b031-2458-4ca4-ad5b-8065ef0c943b" />
+
 # APPLICATION FEATURES
 •	User-friendly graphical interface.
 •	Add new contact details.
